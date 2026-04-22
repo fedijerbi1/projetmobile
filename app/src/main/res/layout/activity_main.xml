@@ -1,0 +1,426 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FDF8F3"
+    android:orientation="vertical">
+
+    <!-- HEADER -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="135dp"
+        android:background="@color/primary"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="0dp"
+            android:layout_height="87dp"
+            android:layout_weight="1"
+            android:scaleType="fitCenter"
+            android:src="@drawable/coffeeshop"/>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:orientation="vertical"
+            android:paddingStart="12dp">
+
+            <TextView
+                android:id="@+id/textView12"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bonjour "
+                android:textColor="#F5C4B3"
+                android:textSize="13sp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="CaféExpress"
+                android:textColor="#FFFFFF"
+                android:textSize="24sp"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+    </LinearLayout>
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- CATEGORIES label -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="CATEGORIES"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="#4A2C17"
+                android:layout_marginBottom="8dp"/>
+
+
+            <Spinner
+                android:id="@+id/spinnerCategory"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:layout_marginBottom="20dp"/>
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Menu"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="#4A2C17"
+                android:layout_marginBottom="10dp"/>
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none"
+                android:layout_marginBottom="20dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingEnd="4dp">
+
+                    <!-- Carte 1 : Espresso -->
+                    <LinearLayout
+                        android:id="@+id/cardEspresso"
+                        android:layout_width="140dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+
+                        android:padding="10dp"
+                        android:layout_marginEnd="12dp"
+                        android:clickable="true"
+                        android:focusable="true">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="90dp"
+
+                            android:text="☕"
+                            android:textSize="40sp"
+                            android:gravity="center"
+                            android:layout_marginBottom="8dp"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Espresso"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            android:textColor="#2C1A0E"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="2.500 DT"
+                            android:textSize="13sp"
+                            android:textColor="#D85A30"/>
+                    </LinearLayout>
+
+                    <!-- Carte 2 : Cappuccino -->
+                    <LinearLayout
+                        android:id="@+id/cardCappuccino"
+                        android:layout_width="140dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+
+                        android:padding="10dp"
+                        android:layout_marginEnd="12dp"
+                        android:clickable="true"
+                        android:focusable="true">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="90dp"
+
+                            android:text="🍵"
+                            android:textSize="40sp"
+                            android:gravity="center"
+                            android:layout_marginBottom="8dp"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Cappuccino"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            android:textColor="#2C1A0E"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="3.000 DT"
+                            android:textSize="13sp"
+                            android:textColor="#D85A30"/>
+                    </LinearLayout>
+
+                    <!-- Carte 3 : Latte -->
+                    <LinearLayout
+                        android:id="@+id/cardLatte"
+                        android:layout_width="140dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+
+                        android:padding="10dp"
+                        android:layout_marginEnd="12dp"
+                        android:clickable="true"
+                        android:focusable="true">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="90dp"
+
+                            android:text="🥛"
+                            android:textSize="40sp"
+                            android:gravity="center"
+                            android:layout_marginBottom="8dp"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Latte"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            android:textColor="#2C1A0E"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="3.200 DT"
+                            android:textSize="13sp"
+                            android:textColor="#D85A30"/>
+                    </LinearLayout>
+
+                    <!-- Carte 4 : Americano -->
+                    <LinearLayout
+                        android:id="@+id/cardAmericano"
+                        android:layout_width="140dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+
+                        android:padding="10dp"
+                        android:layout_marginEnd="12dp"
+                        android:clickable="true"
+                        android:focusable="true">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="90dp"
+
+                            android:text="🫖"
+                            android:textSize="40sp"
+                            android:gravity="center"
+                            android:layout_marginBottom="8dp"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Americano"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            android:textColor="#2C1A0E"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="2.800 DT"
+                            android:textSize="13sp"
+                            android:textColor="#D85A30"/>
+                    </LinearLayout>
+
+                    <!-- Carte 5 : Cold Brew -->
+                    <LinearLayout
+                        android:id="@+id/cardColdBrew"
+                        android:layout_width="140dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+
+                        android:padding="10dp"
+                        android:layout_marginEnd="12dp"
+                        android:clickable="true"
+                        android:focusable="true">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="90dp"
+
+                            android:text="🧋"
+                            android:textSize="40sp"
+                            android:gravity="center"
+                            android:layout_marginBottom="8dp"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Cold Brew"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            android:textColor="#2C1A0E"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="3.500 DT"
+                            android:textSize="13sp"
+                            android:textColor="#D85A30"/>
+                    </LinearLayout>
+
+                    <!-- Carte 6 : Mocha -->
+                    <LinearLayout
+                        android:id="@+id/cardMocha"
+                        android:layout_width="140dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+
+                        android:padding="10dp"
+                        android:layout_marginEnd="12dp"
+                        android:clickable="true"
+                        android:focusable="true">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="90dp"
+
+                            android:text="🍫"
+                            android:textSize="40sp"
+                            android:gravity="center"
+                            android:layout_marginBottom="8dp"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Mocha"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            android:textColor="#2C1A0E"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="3.800 DT"
+                            android:textSize="13sp"
+                            android:textColor="#D85A30"/>
+                    </LinearLayout>
+
+                    <!-- Carte 7 : Croissant -->
+                    <LinearLayout
+                        android:id="@+id/cardCroissant"
+                        android:layout_width="140dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+
+                        android:padding="10dp"
+                        android:clickable="true"
+                        android:focusable="true">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="90dp"
+
+                            android:text="🥐"
+                            android:textSize="40sp"
+                            android:gravity="center"
+                            android:layout_marginBottom="8dp"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Croissant"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            android:textColor="#2C1A0E"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="2000 DT"
+                            android:textSize="13sp"
+                            android:textColor="#D85A30"/>
+                    </LinearLayout>
+                    <LinearLayout
+                        android:id="@+id/cardSandwitch"
+                        android:layout_width="140dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+
+                        android:padding="10dp"
+                        android:clickable="true"
+                        android:focusable="true">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="90dp"
+
+                            android:text="🥪"
+                            android:textSize="40sp"
+                            android:gravity="center"
+                            android:layout_marginBottom="8dp"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Sandwitch"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            android:textColor="#2C1A0E"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="3.500 DT"
+                            android:textSize="13sp"
+                            android:textColor="#D85A30"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+            </HorizontalScrollView>
+
+
+
+
+            <!-- BOUTON ORDER NOW -->
+            <Button
+                android:id="@+id/OrderNow"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="Commander maintenant →"
+                android:textSize="16sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#D85A30"
+                android:stateListAnimator="@null"/>
+            <Button
+                android:id="@+id/Location"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="Partager la Localisation !"
+                android:textSize="16sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#D85A30"
+                android:stateListAnimator="@null"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

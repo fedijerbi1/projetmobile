@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Cafe-resto</string>
+    <string-array name="noms">
+        <item>Express</item>
+        <item>
+Cappicino</item>
+        <item>cafe Normale</item>
+    </string-array>
+</resources>

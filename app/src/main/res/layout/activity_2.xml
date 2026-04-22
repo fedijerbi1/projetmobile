@@ -1,0 +1,730 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FDF8F3"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="79dp"
+        android:background="#4A2C17"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="12dp">
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:backgroundTint="#6B3D22"
+            android:padding="0dp"
+            android:stateListAnimator="@null"
+            android:text="&lt;"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Votre Commande"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:paddingStart="12dp"/>
+
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="BOISSONS"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:textColor="#712B13"
+                android:layout_marginBottom="8dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="10dp"
+                android:layout_marginBottom="8dp">
+
+                <TextView
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:text="☕"
+                    android:textSize="20sp"
+                    android:gravity="center"
+                    android:layout_marginEnd="10dp"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Espresso"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:textColor="#2C1A0E"/>
+
+
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="2.500 DT"
+                        android:textSize="11sp"
+                        android:textColor="#D85A30"/>
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnEspressoMinus"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:backgroundTint="#FFF3ED"
+                    android:padding="0dp"
+                    android:stateListAnimator="@null"
+                    android:text="-"
+                    android:textColor="#D85A30"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:id="@+id/tvEspressoQty"
+                    android:layout_width="30dp"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="#2C1A0E"
+                    android:gravity="center"/>
+
+                <Button
+
+                    android:id="@+id/btnEspressoPlus"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:backgroundTint="#D85A30"
+                    android:padding="0dp"
+                    android:stateListAnimator="@null"
+                    android:text="+"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp" />
+
+            </LinearLayout>
+
+            <!-- CAPPUCCINO -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="10dp"
+                android:layout_marginBottom="8dp">
+
+                <TextView
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:text="🍵"
+                    android:textSize="20sp"
+                    android:gravity="center"
+                    android:layout_marginEnd="10dp"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Cappuccino"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:textColor="#2C1A0E"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="3.000 DT"
+                        android:textSize="11sp"
+                        android:textColor="#D85A30"/>
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnCappuccinoMinus"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:backgroundTint="#FFF3ED"
+                    android:padding="0dp"
+                    android:stateListAnimator="@null"
+                    android:text="-"
+                    android:textColor="#D85A30"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:id="@+id/tvCappuccinoQty"
+                    android:layout_width="30dp"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="#2C1A0E"
+                    android:gravity="center"/>
+
+                <Button
+                    android:id="@+id/btnCappuccinoPlus"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:backgroundTint="#D85A30"
+                    android:padding="0dp"
+                    android:stateListAnimator="@null"
+                    android:text="+"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp" />
+
+            </LinearLayout>
+
+            <!-- LATTE -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="10dp"
+                android:layout_marginBottom="8dp">
+
+                <TextView
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:text="🥛"
+                    android:textSize="20sp"
+                    android:gravity="center"
+                    android:layout_marginEnd="10dp"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Latte"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:textColor="#2C1A0E"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="3.200 DT"
+                        android:textSize="11sp"
+                        android:textColor="#D85A30"/>
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnLatteMinus"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:backgroundTint="#FFF3ED"
+                    android:padding="0dp"
+                    android:stateListAnimator="@null"
+                    android:text="-"
+                    android:textColor="#D85A30"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:id="@+id/tvLatteQty"
+                    android:layout_width="30dp"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="#2C1A0E"
+                    android:gravity="center"/>
+
+                <Button
+                    android:id="@+id/btnLattePlus"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:backgroundTint="#D85A30"
+                    android:padding="0dp"
+                    android:stateListAnimator="@null"
+                    android:text="+"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp" />
+
+            </LinearLayout>
+
+            <!-- COLD BREW -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="10dp"
+                android:layout_marginBottom="8dp">
+
+                <TextView
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:text="🧋"
+                    android:textSize="20sp"
+                    android:gravity="center"
+                    android:layout_marginEnd="10dp"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Cold Brew"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:textColor="#2C1A0E"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="3.500 DT"
+                        android:textSize="11sp"
+                        android:textColor="#D85A30"/>
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnColdBrewMinus"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:backgroundTint="#FFF3ED"
+                    android:padding="0dp"
+                    android:stateListAnimator="@null"
+                    android:text="-"
+                    android:textColor="#D85A30"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:id="@+id/tvColdBrewQty"
+                    android:layout_width="30dp"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="#2C1A0E"
+                    android:gravity="center"/>
+
+                <Button
+                    android:id="@+id/btnColdBrewPlus"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:backgroundTint="#D85A30"
+                    android:padding="0dp"
+                    android:stateListAnimator="@null"
+                    android:text="+"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="10dp"
+                android:layout_marginBottom="8dp">
+
+                <TextView
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:text="🍫"
+                    android:textSize="20sp"
+                    android:gravity="center"
+                    android:layout_marginEnd="10dp"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Mocha"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:textColor="#2C1A0E"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="3.800 DT"
+                        android:textSize="11sp"
+                        android:textColor="#D85A30"/>
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnMochaMinus"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:backgroundTint="#FFF3ED"
+                    android:padding="0dp"
+                    android:stateListAnimator="@null"
+                    android:text="-"
+                    android:textColor="#D85A30"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:id="@+id/tvMochaQty"
+                    android:layout_width="30dp"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="#2C1A0E"
+                    android:gravity="center"/>
+
+                <Button
+                    android:id="@+id/btnMochaPlus"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:backgroundTint="#D85A30"
+                    android:padding="0dp"
+                    android:stateListAnimator="@null"
+                    android:text="+"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp" />
+
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E8DDD5"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="12dp"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NIVEAU DE SUCRE"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:textColor="#712B13"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioGroup
+                android:id="@+id/radioGroupSugar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="4dp"
+                android:layout_marginBottom="12dp">
+
+                <RadioButton
+                    android:id="@+id/radioNoSugar"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:buttonTint="#D85A30"
+                    android:checked="true"
+                    android:paddingStart="10dp"
+                    android:text="Sans sucre"
+                    android:textSize="13sp" />
+
+                <RadioButton
+                    android:id="@+id/radioNormalSugar"
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:text="Sucre normal"
+                    android:textSize="13sp"
+                    android:paddingStart="10dp"
+                    android:buttonTint="#D85A30"/>
+
+                <RadioButton
+                    android:id="@+id/radioExtraSugar"
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:text="Extra sucré"
+                    android:textSize="13sp"
+                    android:paddingStart="10dp"
+                    android:buttonTint="#D85A30"/>
+
+            </RadioGroup>
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E8DDD5"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NOURRITURE"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:textColor="#712B13"
+                android:layout_marginBottom="8dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="10dp"
+                android:layout_marginBottom="8dp">
+
+                <TextView
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:text="🥐"
+                    android:textSize="20sp"
+                    android:gravity="center"
+                    android:layout_marginEnd="10dp"/>
+
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Croissant"
+                        android:textColor="#2C1A0E"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="2.000 DT"
+                        android:textSize="11sp"
+                        android:textColor="#D85A30"/>
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnCroissantMinus"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:text="-"
+                    android:textSize="16sp"
+                    android:textColor="#D85A30"
+                    android:backgroundTint="#FFF3ED"
+                    android:padding="0dp"
+                    android:stateListAnimator="@null"/>
+
+                <TextView
+                    android:id="@+id/tvCroissantQty"
+                    android:layout_width="30dp"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="#2C1A0E"
+                    android:gravity="center"/>
+
+                <Button
+                    android:id="@+id/btnCroissantPlus"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:text="+"
+                    android:textSize="16sp"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#D85A30"
+                    android:padding="0dp"
+                    android:stateListAnimator="@null"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="10dp"
+                android:layout_marginBottom="8dp">
+
+                <TextView
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:text="🧁"
+                    android:textSize="20sp"
+                    android:gravity="center"
+                    android:layout_marginEnd="10dp"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Muffin"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:textColor="#2C1A0E"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="1.800 DT"
+                        android:textSize="11sp"
+                        android:textColor="#D85A30"/>
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnMuffinMinus"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:text="-"
+                    android:textSize="16sp"
+                    android:textColor="#D85A30"
+                    android:backgroundTint="#FFF3ED"
+                    android:padding="0dp"
+                    android:stateListAnimator="@null"/>
+
+                <TextView
+                    android:id="@+id/tvMuffinQty"
+                    android:layout_width="30dp"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="#2C1A0E"
+                    android:gravity="center"/>
+
+                <Button
+                    android:id="@+id/btnMuffinPlus"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:text="+"
+                    android:textSize="16sp"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#D85A30"
+                    android:padding="0dp"
+                    android:stateListAnimator="@null"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="10dp"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:text="🥪"
+                    android:textSize="20sp"
+                    android:gravity="center"
+                    android:layout_marginEnd="10dp"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Sandwich"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:textColor="#2C1A0E"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="3.500 DT"
+                        android:textSize="11sp"
+                        android:textColor="#D85A30"/>
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnSandwichMinus"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:text="-"
+                    android:textSize="16sp"
+                    android:textColor="#D85A30"
+                    android:backgroundTint="#FFF3ED"
+                    android:padding="0dp"
+                    android:stateListAnimator="@null"/>
+
+                <TextView
+                    android:id="@+id/tvSandwichQty"
+                    android:layout_width="30dp"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="#2C1A0E"
+                    android:gravity="center"/>
+
+                <Button
+                    android:id="@+id/btnSandwichPlus"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:text="+"
+                    android:textSize="16sp"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#D85A30"
+                    android:padding="0dp"
+                    android:stateListAnimator="@null"/>
+
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnConfirm"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_weight="1"
+                    android:text="Confirm"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#D85A30"
+                    android:layout_marginEnd="6dp"
+                    android:stateListAnimator="@null"/>
+
+
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

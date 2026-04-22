@@ -1,0 +1,19 @@
+<resources>
+    <!-- Les couleurs principales (Rappellent le café torréfié et l'espresso) -->
+    <color name="primary">#6D4C41</color>       <!-- Marron Café doux -->
+    <color name="primary_dark">#3E2723</color>  <!-- Marron très foncé (Espresso) pour la barre du haut -->
+
+    <!-- La couleur d'accentuation (Pour attirer l'oeil sur le bouton "Commander" ou "Ajouter") -->
+    <color name="accent">#E67E22</color>        <!-- Caramel / Orange chaud -->
+
+    <!-- Les couleurs de fond (Rappellent la mousse de lait et la crème, très doux pour les yeux) -->
+    <color name="bg_start">#F9F6F0</color>      <!-- Crème très clair -->
+    <color name="bg_end">#EFEBE9</color>        <!-- Beige léger -->
+
+    <!-- Couleur des cartes et des zones de texte -->
+    <color name="surface">#FFFFFF</color>       <!-- Blanc pur pour faire ressortir les éléments -->
+
+    <!-- Couleurs des textes -->
+    <color name="text_main">#2D2320</color>     <!-- Noir/Marron très foncé (Plus doux à lire que le vrai noir) -->
+    <color name="text_hint">#8D7B75</color>     <!-- Marron grisé pour les textes secondaires ou les indices -->
+</resources>
